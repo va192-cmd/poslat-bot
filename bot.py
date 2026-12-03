@@ -12,7 +12,7 @@ ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 
 PHRASE_SENT = "@{u} был послан нах#й"
 PHRASE_BLOCK = "этого пользователя послать нельзя 🤷"
-EXC_FILE = "exceptions.json"
+EXC_FILE = "/app/data/exceptions.json"
 
 USERNAME = r"[a-zA-Z0-9_]{5,32}"
 TRIGGER_RE = re.compile(rf"(?iu)послать\s+@?({USERNAME})")
