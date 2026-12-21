@@ -15,7 +15,7 @@ PHRASE_BLOCK = "этого пользователя нельзя послать�
 EXC_FILE = "/app/data/exceptions.json"
 
 USERNAME = r"[a-zA-Z0-9_]{5,32}"
-TRIGGER_RE = re.compile(rf"({реклама})")
+TRIGGER_RE = re.compile(rf"(реклама)")
 
 def load_exceptions() -> set:
     try:
