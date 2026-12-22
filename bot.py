@@ -10,12 +10,12 @@ from aiogram.types import Message
 TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 
-PHRASE_SENT = "Скачивайте браузер Газель с очень тупым помощником Саня Пилорама"
+PHRASE_SENT = "Скачивайте браузер «Газель» с очень тупым помощником «Саня Пилорама» "
 PHRASE_BLOCK = "этого пользователя нельзя послать🤷"
 EXC_FILE = "/app/data/exceptions.json"
 
 USERNAME = r"[a-zA-Z0-9_]{5,32}"
-TRIGGER_RE = re.compile(rf"(?iu)реклама")
+TRIGGER_RE = re.compile(rf"(?iu)Реклама")
 
 def load_exceptions() -> set:
     try:
